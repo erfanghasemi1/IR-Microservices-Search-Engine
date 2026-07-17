@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "dgSpecHash": "CRLPMGAzde8=",
+  "success": true,
+  "projectFilePath": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\IRSearchEngine.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\rose\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.9\\microsoft.aspnetcore.openapi.10.0.9.nupkg.sha512",
+    "C:\\Users\\rose\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512",
+    "C:\\Users\\rose\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.23.0\\microsoft.visualstudio.azure.containers.tools.targets.1.23.0.nupkg.sha512",
+    "C:\\Users\\rose\\.nuget\\packages\\rabbitmq.client\\7.2.1\\rabbitmq.client.7.2.1.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'Microsoft.OpenApi' 2.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
+      "projectPath": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\IRSearchEngine.Api.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\IRSearchEngine.Api.csproj",
+      "libraryId": "Microsoft.OpenApi",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

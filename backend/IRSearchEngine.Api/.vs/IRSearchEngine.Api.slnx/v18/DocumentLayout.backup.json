@@ -1,0 +1,259 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|e:\\uniir\\ir-microservices-search-engine\\backend\\irsearchengine.api\\irsearchengine.api\\requests.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|solutionrelative:irsearchengine.api\\requests.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rose\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.23.0\\build\\Container.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|e:\\uniir\\ir-microservices-search-engine\\backend\\irsearchengine.api\\irsearchengine.api\\services\\searchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|solutionrelative:irsearchengine.api\\services\\searchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|e:\\uniir\\ir-microservices-search-engine\\backend\\irsearchengine.api\\irsearchengine.api\\messaging\\rabbitmqpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|solutionrelative:irsearchengine.api\\messaging\\rabbitmqpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|e:\\uniir\\ir-microservices-search-engine\\backend\\irsearchengine.api\\irsearchengine.api\\messaging\\rabbitmqconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|solutionrelative:irsearchengine.api\\messaging\\rabbitmqconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|e:\\uniir\\ir-microservices-search-engine\\backend\\irsearchengine.api\\irsearchengine.api\\messaging\\interfaces\\irabbitmqpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|solutionrelative:irsearchengine.api\\messaging\\interfaces\\irabbitmqpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|e:\\uniir\\ir-microservices-search-engine\\backend\\irsearchengine.api\\irsearchengine.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|solutionrelative:irsearchengine.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|e:\\uniir\\ir-microservices-search-engine\\backend\\irsearchengine.api\\irsearchengine.api\\messaging\\rabbitmqconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|solutionrelative:irsearchengine.api\\messaging\\rabbitmqconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|e:\\uniir\\ir-microservices-search-engine\\backend\\irsearchengine.api\\irsearchengine.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|solutionrelative:irsearchengine.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|e:\\uniir\\ir-microservices-search-engine\\backend\\irsearchengine.api\\irsearchengine.api\\configuration\\rabbitmqsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|solutionrelative:irsearchengine.api\\configuration\\rabbitmqsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|e:\\uniir\\ir-microservices-search-engine\\backend\\irsearchengine.api\\irsearchengine.api\\controllers\\searchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|solutionrelative:irsearchengine.api\\controllers\\searchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|e:\\uniir\\ir-microservices-search-engine\\backend\\irsearchengine.api\\irsearchengine.api\\interfaces\\isearchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|solutionrelative:irsearchengine.api\\interfaces\\isearchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|e:\\uniir\\ir-microservices-search-engine\\backend\\irsearchengine.api\\irsearchengine.api\\dtos\\searchresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|solutionrelative:irsearchengine.api\\dtos\\searchresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|e:\\uniir\\ir-microservices-search-engine\\backend\\irsearchengine.api\\irsearchengine.api\\dtos\\searchrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|solutionrelative:irsearchengine.api\\dtos\\searchrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|e:\\uniir\\ir-microservices-search-engine\\backend\\irsearchengine.api\\irsearchengine.api\\controllers\\healthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AAB38C-F594-6707-A2E0-33EC9754B6E3}|IRSearchEngine.Api\\IRSearchEngine.Api.csproj|solutionrelative:irsearchengine.api\\controllers\\healthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Requests.http",
+              "DocumentMoniker": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\Requests.http",
+              "RelativeDocumentMoniker": "IRSearchEngine.Api\\Requests.http",
+              "ToolTip": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\Requests.http",
+              "RelativeToolTip": "IRSearchEngine.Api\\Requests.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-07-17T20:10:27.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Container.targets",
+              "DocumentMoniker": "C:\\Users\\rose\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.23.0\\build\\Container.targets",
+              "ToolTip": "C:\\Users\\rose\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.23.0\\build\\Container.targets",
+              "ViewState": "AgIAANYAAAAAAAAAAAAewOQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-07-17T19:53:30.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IRabbitMQPublisher.cs",
+              "DocumentMoniker": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\Messaging\\Interfaces\\IRabbitMQPublisher.cs",
+              "RelativeDocumentMoniker": "IRSearchEngine.Api\\Messaging\\Interfaces\\IRabbitMQPublisher.cs",
+              "ToolTip": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\Messaging\\Interfaces\\IRabbitMQPublisher.cs",
+              "RelativeToolTip": "IRSearchEngine.Api\\Messaging\\Interfaces\\IRabbitMQPublisher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T19:19:49.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RabbitMQConsumer.cs",
+              "DocumentMoniker": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\Messaging\\RabbitMQConsumer.cs",
+              "RelativeDocumentMoniker": "IRSearchEngine.Api\\Messaging\\RabbitMQConsumer.cs",
+              "ToolTip": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\Messaging\\RabbitMQConsumer.cs",
+              "RelativeToolTip": "IRSearchEngine.Api\\Messaging\\RabbitMQConsumer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T19:19:20.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RabbitMQPublisher.cs",
+              "DocumentMoniker": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\Messaging\\RabbitMQPublisher.cs",
+              "RelativeDocumentMoniker": "IRSearchEngine.Api\\Messaging\\RabbitMQPublisher.cs",
+              "ToolTip": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\Messaging\\RabbitMQPublisher.cs",
+              "RelativeToolTip": "IRSearchEngine.Api\\Messaging\\RabbitMQPublisher.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwB8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T19:18:38.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RabbitMQConnection.cs",
+              "DocumentMoniker": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\Messaging\\RabbitMQConnection.cs",
+              "RelativeDocumentMoniker": "IRSearchEngine.Api\\Messaging\\RabbitMQConnection.cs",
+              "ToolTip": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\Messaging\\RabbitMQConnection.cs",
+              "RelativeToolTip": "IRSearchEngine.Api\\Messaging\\RabbitMQConnection.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T19:18:18.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "IRSearchEngine.Api\\appsettings.json",
+              "ToolTip": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\appsettings.json",
+              "RelativeToolTip": "IRSearchEngine.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-17T19:10:06.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RabbitMQSettings.cs",
+              "DocumentMoniker": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\Configuration\\RabbitMQSettings.cs",
+              "RelativeDocumentMoniker": "IRSearchEngine.Api\\Configuration\\RabbitMQSettings.cs",
+              "ToolTip": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\Configuration\\RabbitMQSettings.cs",
+              "RelativeToolTip": "IRSearchEngine.Api\\Configuration\\RabbitMQSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T19:05:18.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SearchService.cs",
+              "DocumentMoniker": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\Services\\SearchService.cs",
+              "RelativeDocumentMoniker": "IRSearchEngine.Api\\Services\\SearchService.cs",
+              "ToolTip": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\Services\\SearchService.cs",
+              "RelativeToolTip": "IRSearchEngine.Api\\Services\\SearchService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T18:52:48.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ISearchService.cs",
+              "DocumentMoniker": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\Interfaces\\ISearchService.cs",
+              "RelativeDocumentMoniker": "IRSearchEngine.Api\\Interfaces\\ISearchService.cs",
+              "ToolTip": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\Interfaces\\ISearchService.cs",
+              "RelativeToolTip": "IRSearchEngine.Api\\Interfaces\\ISearchService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T18:49:30.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SearchController.cs",
+              "DocumentMoniker": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\Controllers\\SearchController.cs",
+              "RelativeDocumentMoniker": "IRSearchEngine.Api\\Controllers\\SearchController.cs",
+              "ToolTip": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\Controllers\\SearchController.cs",
+              "RelativeToolTip": "IRSearchEngine.Api\\Controllers\\SearchController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T18:32:32.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SearchResponse.cs",
+              "DocumentMoniker": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\DTOs\\SearchResponse.cs",
+              "RelativeDocumentMoniker": "IRSearchEngine.Api\\DTOs\\SearchResponse.cs",
+              "ToolTip": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\DTOs\\SearchResponse.cs",
+              "RelativeToolTip": "IRSearchEngine.Api\\DTOs\\SearchResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T18:31:41.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SearchRequest.cs",
+              "DocumentMoniker": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\DTOs\\SearchRequest.cs",
+              "RelativeDocumentMoniker": "IRSearchEngine.Api\\DTOs\\SearchRequest.cs",
+              "ToolTip": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\DTOs\\SearchRequest.cs",
+              "RelativeToolTip": "IRSearchEngine.Api\\DTOs\\SearchRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T18:30:45.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HealthController.cs",
+              "DocumentMoniker": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\Controllers\\HealthController.cs",
+              "RelativeDocumentMoniker": "IRSearchEngine.Api\\Controllers\\HealthController.cs",
+              "ToolTip": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\Controllers\\HealthController.cs",
+              "RelativeToolTip": "IRSearchEngine.Api\\Controllers\\HealthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T18:26:56.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\Program.cs",
+              "RelativeDocumentMoniker": "IRSearchEngine.Api\\Program.cs",
+              "ToolTip": "E:\\UniIR\\IR-Microservices-Search-Engine\\backend\\IRSearchEngine.Api\\IRSearchEngine.Api\\Program.cs",
+              "RelativeToolTip": "IRSearchEngine.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T18:21:30.366Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
