@@ -1,0 +1,7 @@
+scrapy
+pandas
+numpy
+scikit-learn
+pika
+lxml
+joblib
