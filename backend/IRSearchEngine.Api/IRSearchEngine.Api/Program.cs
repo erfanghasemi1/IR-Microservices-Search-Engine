@@ -19,6 +19,8 @@ builder.Services.AddSingleton<RabbitMQConnection>();
 
 builder.Services.AddScoped<IRabbitMQPublisher, RabbitMQPublisher>();
 
+builder.Services.AddScoped<IRabbitMQConsumer, RabbitMQConsumer>();
+
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
 
