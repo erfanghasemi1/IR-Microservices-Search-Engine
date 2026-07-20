@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("IRSearchEngine.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fce140b1ee44a678082966d2a725438192db396b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d1b56818a9f2bc2b0e1eadf9807092838b7312a7")]
 [assembly: System.Reflection.AssemblyProductAttribute("IRSearchEngine.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("IRSearchEngine.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

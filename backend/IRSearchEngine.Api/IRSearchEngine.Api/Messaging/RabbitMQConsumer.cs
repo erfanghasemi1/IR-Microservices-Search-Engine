@@ -1,4 +1,5 @@
 ﻿using System.Text;
+using System.Threading.Channels;
 using IRSearchEngine.Api.Messaging.Interfaces;
 using RabbitMQ.Client;
 using RabbitMQ.Client.Events;
@@ -45,7 +46,8 @@ public class RabbitMQConsumer : IRabbitMQConsumer
             tcs.TrySetResult(message);
 
 
-            await Task.CompletedTask;
+            await channel.CloseAsync();
+            await connection.CloseAsync();
         };
 
 
