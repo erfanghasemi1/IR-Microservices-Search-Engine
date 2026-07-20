@@ -1,0 +1,207 @@
+.container {
+
+  min-height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #667eea,
+      #764ba2
+    );
+
+  padding: 30px;
+
+}
+
+
+
+.card {
+
+  width: 700px;
+
+  background: white;
+
+  border-radius: 20px;
+
+  padding: 40px;
+
+  box-shadow:
+    0 20px 40px rgba(0,0,0,0.15);
+
+}
+
+
+
+h1 {
+
+  text-align: center;
+
+  font-size: 40px;
+
+  margin-bottom: 10px;
+
+}
+
+
+
+.subtitle {
+
+  text-align: center;
+
+  color: #666;
+
+  margin-bottom: 35px;
+
+}
+
+
+
+.search-box {
+
+  display: flex;
+
+  gap: 15px;
+
+}
+
+
+
+input {
+
+  flex: 1;
+
+  padding: 15px;
+
+  border-radius: 12px;
+
+  border: 1px solid #ddd;
+
+  font-size: 16px;
+
+}
+
+
+
+input:focus {
+
+  outline: none;
+
+  border-color: #667eea;
+
+}
+
+
+
+button {
+
+  padding: 15px 30px;
+
+  border-radius: 12px;
+
+  border: none;
+
+  background:
+
+    linear-gradient(
+      135deg,
+      #667eea,
+      #764ba2
+    );
+
+  color: white;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+}
+
+
+
+button:hover {
+
+  opacity: 0.9;
+
+}
+
+
+
+.results {
+
+  margin-top: 40px;
+
+}
+
+
+
+.result-card {
+
+  margin-top: 20px;
+
+  padding: 20px;
+
+  border-radius: 15px;
+
+  background: #f7f7f7;
+
+  border-left: 5px solid #667eea;
+
+}
+
+
+
+.result-card h3 {
+
+  margin-top: 0;
+
+}
+
+
+
+.result-card span {
+
+  color: #667eea;
+
+  font-weight: bold;
+
+}
+
+.result-card {
+
+    transition: 0.3s;
+
+}
+
+
+.result-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+    0 10px 20px rgba(0,0,0,0.1);
+
+}
+
+
+.result-card p {
+
+    line-height: 1.6;
+
+    color:#555;
+
+}
+
+
+.error {
+
+    color:red;
+
+    text-align:center;
+
+}
