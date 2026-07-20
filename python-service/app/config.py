@@ -15,4 +15,4 @@ REQUEST_QUEUE = "ir-search-request"
 RESPONSE_QUEUE = "ir-search-response"
 
 
-RABBITMQ_HOST = "localhost"
+RABBITMQ_HOST = "rabbitmq"

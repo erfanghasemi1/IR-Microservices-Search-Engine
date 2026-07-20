@@ -10,5 +10,5 @@ POST {{IRSearchEngine.Api_HostAddress}}/api/search
 Content-Type: application/json
 
 {
-  "query": "love"
+  "query": "artificial intelligence"
 }

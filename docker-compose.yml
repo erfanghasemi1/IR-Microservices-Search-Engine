@@ -1,9 +1,7 @@
 services:
 
   rabbitmq:
-
     image: rabbitmq:3-management
-
     container_name: ir-rabbitmq
 
     ports:
@@ -11,9 +9,41 @@ services:
       - "15672:15672"
 
     environment:
-
       RABBITMQ_DEFAULT_USER: guest
-
       RABBITMQ_DEFAULT_PASS: guest
 
     restart: always
+
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "check_running"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+
+  api:
+    build:
+      context: ./backend/IRSearchEngine.Api
+      dockerfile: IRSearchEngine.Api/Dockerfile
+
+    container_name: ir-api
+
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+
+    ports:
+      - "5000:8080"
+      - "5001:8081"
+
+
+  python-worker:
+    build:
+      context: ./python-service
+      dockerfile: Dockerfile
+
+    container_name: ir-python
+
+    depends_on:
+      rabbitmq:
+        condition: service_healthy

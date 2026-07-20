@@ -1,6 +1,6 @@
 from scrapy.crawler import CrawlerProcess
 
-from crawler import WikipediaSpider
+from crawler import QuotesSpider
 
 
 
@@ -28,7 +28,7 @@ def run():
 
 
     process.crawl(
-        WikipediaSpider
+        QuotesSpider
     )
 
 

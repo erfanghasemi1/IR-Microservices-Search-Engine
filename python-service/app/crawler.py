@@ -1,68 +1,47 @@
 import scrapy
+import csv
 
 
-class WikipediaSpider(scrapy.Spider):
+class QuotesSpider(scrapy.Spider):
 
-    name = "wikipedia"
-
-    allowed_domains = [
-        "en.wikipedia.org"
-    ]
+    name = "quotes"
 
     start_urls = [
-        "https://en.wikipedia.org/wiki/Artificial_intelligence"
+        "https://quotes.toscrape.com/"
     ]
-
-
-    custom_settings = {
-
-        "DEPTH_LIMIT": 2,
-
-        "CLOSESPIDER_PAGECOUNT": 100
-
-    }
 
 
     def parse(self, response):
 
-        title = response.css(
-            "h1#firstHeading"
-        ).xpath("string(.)").get()
+        quotes = response.css("div.quote")
 
 
-        paragraphs = response.css(
-            "div.mw-parser-output p ::text"
-        ).getall()
+        for quote in quotes:
+
+            text = quote.css(
+                "span.text::text"
+            ).get()
 
 
-        content = " ".join(
-            paragraphs
-        ).strip()
+            author = quote.css(
+                "small.author::text"
+            ).get()
 
-
-        if title and content:
 
             yield {
-
-                "title": title.strip(),
-
-                "content": content
-
+                "title": author,
+                "content": text
             }
 
 
-        links = response.css(
-            "a::attr(href)"
-        ).getall()
+        next_page = response.css(
+            "li.next a::attr(href)"
+        ).get()
 
 
-        for link in links:
+        if next_page:
 
-            if link.startswith("/wiki/"):
-
-                if ":" not in link:
-
-                    yield response.follow(
-                        link,
-                        callback=self.parse
-                    )
+            yield response.follow(
+                next_page,
+                callback=self.parse
+            )

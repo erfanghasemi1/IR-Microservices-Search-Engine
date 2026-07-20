@@ -1,5 +1,3 @@
-import json
-
 from ir_engine import IRSearchEngine
 from rabbitmq import RabbitMQClient
 
@@ -28,34 +26,20 @@ def process_message(
 
     print("Message received")
 
-
-    request = json.loads(
-        body
-    )
-
-
-    query = request.get(
-        "query"
-    )
-
+    query = body.decode("utf-8")
 
     print(
         "Searching for:",
         query
     )
 
-
     results = engine.search(
         query
     )
 
-
     response = {
-
         "results": results
-
     }
-
 
     rabbit.publish_response(
         response
