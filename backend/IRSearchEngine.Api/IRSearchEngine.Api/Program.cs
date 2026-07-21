@@ -10,16 +10,19 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();
 
-builder.Services.AddScoped<ISearchService, SearchService>();
-
 builder.Services.Configure<RabbitMQSettings>(
     builder.Configuration.GetSection("RabbitMq"));
 
+// Register RabbitMQ services as singletons for connection reuse
 builder.Services.AddSingleton<RabbitMQConnection>();
+builder.Services.AddSingleton<IRabbitMQPublisher, RabbitMQPublisher>();
+builder.Services.AddSingleton<RabbitMQConsumer>();
 
-builder.Services.AddScoped<IRabbitMQPublisher, RabbitMQPublisher>();
+// Register background consumer service
+builder.Services.AddHostedService<RabbitMQConsumerService>();
 
-builder.Services.AddScoped<IRabbitMQConsumer, RabbitMQConsumer>();
+// Register SearchService as scoped (new instance per request)
+builder.Services.AddScoped<ISearchService, SearchService>();
 
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();

@@ -1,5 +1,6 @@
 import json
 import pika
+import pika.exceptions
 
 from config import (
     RABBITMQ_HOST,
@@ -21,7 +22,9 @@ class RabbitMQClient:
     def connect(self):
 
         parameters = pika.ConnectionParameters(
-            host=RABBITMQ_HOST
+            host=RABBITMQ_HOST,
+            heartbeat=600,
+            blocked_connection_timeout=300
         )
 
 
@@ -47,6 +50,12 @@ class RabbitMQClient:
         )
 
 
+        # Set prefetch to 1 for fair distribution
+        self.channel.basic_qos(
+            prefetch_count=1
+        )
+
+
         print("Connected to RabbitMQ")
 
 
@@ -64,7 +73,7 @@ class RabbitMQClient:
 
             on_message_callback=callback,
 
-            auto_ack=True
+            auto_ack=False  # Manual acknowledgment for reliability
 
         )
 
@@ -73,10 +82,16 @@ class RabbitMQClient:
 
 
 
-    def publish_response(self, response):
+    def publish_response(self, response, correlation_id=None):
 
         message = json.dumps(
             response
+        )
+
+        properties = pika.BasicProperties(
+            delivery_mode=2,  # Make message persistent
+            content_type='application/json',
+            correlation_id=correlation_id
         )
 
 
@@ -86,19 +101,31 @@ class RabbitMQClient:
 
             routing_key=RESPONSE_QUEUE,
 
+            properties=properties,
+
             body=message
 
         )
 
 
         print(
-            "Response sent"
+            f"Response sent with correlation_id: {correlation_id}"
+        )
+
+
+
+    def acknowledge_message(self, delivery_tag):
+
+        """Acknowledge a message after processing"""
+
+        self.channel.basic_ack(
+            delivery_tag=delivery_tag
         )
 
 
 
     def close(self):
 
-        if self.connection:
+        if self.connection and self.connection.is_open:
 
             self.connection.close()

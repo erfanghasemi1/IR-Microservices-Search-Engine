@@ -2,6 +2,6 @@
 {
     public interface IRabbitMQPublisher
     {
-        Task Publish(string message, string queueName);
+        Task PublishAsync(string message, string queueName, string correlationId);
     }
 }

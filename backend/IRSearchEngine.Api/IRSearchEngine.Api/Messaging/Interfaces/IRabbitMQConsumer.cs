@@ -1,7 +1,8 @@
 ﻿namespace IRSearchEngine.Api.Messaging.Interfaces
 {
-    public interface IRabbitMQConsumer
+    public interface IRabbitMQConsumer : IDisposable
     {
-        Task<string?> ConsumeAsync(string queueName);
+        Task StartConsumingAsync(string queueName, Func<string, string, Task<string>> messageHandler);
+        Task StopConsumingAsync();
     }
 }

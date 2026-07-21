@@ -27,23 +27,55 @@ def process_message(
     print("Message received")
 
     query = body.decode("utf-8")
+    correlation_id = properties.correlation_id
 
     print(
-        "Searching for:",
-        query
+        f"Searching for: {query} (correlation_id: {correlation_id})"
     )
 
-    results = engine.search(
-        query
-    )
+    try:
+        results = engine.search(
+            query
+        )
 
-    response = {
-        "results": results
-    }
+        response = {
+            "results": results,
+            "query": query,
+            "status": "success"
+        }
 
-    rabbit.publish_response(
-        response
-    )
+        rabbit.publish_response(
+            response,
+            correlation_id=correlation_id
+        )
+
+        # Acknowledge the message after successful processing
+        rabbit.acknowledge_message(method.delivery_tag)
+
+        print(
+            f"Search completed for: {query}"
+        )
+
+    except Exception as e:
+        print(
+            f"Error processing search: {e}"
+        )
+
+        # Send error response
+        error_response = {
+            "results": [],
+            "query": query,
+            "status": "error",
+            "error": str(e)
+        }
+
+        rabbit.publish_response(
+            error_response,
+            correlation_id=correlation_id
+        )
+
+        # Still acknowledge to prevent requeue loops
+        rabbit.acknowledge_message(method.delivery_tag)
 
 
 
